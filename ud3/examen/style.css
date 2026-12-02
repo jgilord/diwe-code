@@ -232,14 +232,6 @@ body {
   }
 }
 
-.calendario {
-  background-color: white;
-  border: 1px solid gray;
-  border-radius: 1rem;
-  height: 100%;
-  margin-top: 1.5rem;
-}
-
 .seccion-programacion-entradas {
   width: 280px;
   height: fit-content;
@@ -291,45 +283,57 @@ body {
   grid-template-columns: 60px repeat(3, 1fr);
   grid-template-rows: repeat(9, 1fr);
   position: relative;
+  background-color: white;
+  border: 1px solid gray;
+  border-radius: 1rem;
+  height: 100%;
+  margin-top: 1.5rem;
 }
 
 .calendario-titulo {
   align-self: center;
   font-weight: 700;
+  grid-row: 1 / 2;
+  z-index: 2;
+  padding-left: 0.5rem;
 }
 
-.calendario-titulo-linea {
-  grid-column-start: 1;
-  grid-column-end: 5;
-  grid-row-start: 1;
-  grid-row-end: 2;
-  background-color: red;
-  /* position: absolute; */
+.calendario-titulo-1 {
+  grid-column: 2 / 3;
+}
+.calendario-titulo-2 {
+  grid-column: 3 / 4;
+}
+.calendario-titulo-3 {
+  grid-column: 4 / 5;
 }
 
 .calendario-titulo-primero {
   grid-column-start: 2;
 }
 
+.calendario-hora {
+  z-index: 2;
+}
+
+.calendario-hora-16 {
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+}
+
 .calendario-hora-17 {
-  grid-column-start: 1;
-  grid-column-end: 2;
-  grid-row-start: 4;
-  grid-row-end: 5;
+  grid-column: 1 / 2;
+  grid-row: 4 / 5;
 }
 
 .calendario-hora-18 {
-  grid-column-start: 1;
-  grid-column-end: 2;
-  grid-row-start: 6;
-  grid-row-end: 7;
+  grid-column: 1 / 2;
+  grid-row: 6 / 7;
 }
 
 .calendario-hora-19 {
-  grid-column-start: 1;
-  grid-column-end: 2;
-  grid-row-start: 8;
-  grid-row-end: 9;
+  grid-column: 1 / 2;
+  grid-row: 8 / 9;
 }
 
 .calendario-tarjeta {
@@ -337,69 +341,70 @@ body {
   background-color: lightcyan;
   border-left: 4px solid black;
   padding: 0.5rem;
-  h6 {
-    font-size: 16px;
-  }
-  p {
-    font-size: 12px;
-    font-weight: 600;
-    color: gray;
-  }
+  z-index: 2;
+}
+
+.calendario-tarjeta h6 {
+  font-size: 16px;
+}
+
+.calendario-tarjeta p {
+  font-size: 12px;
+  font-weight: 600;
+  color: gray;
 }
 
 .calendario-tarjeta-1 {
-  grid-row: span 3;
+  grid-column: 2 / 3;
+  grid-row: 2 / 5;
 }
 
 .calendario-tarjeta-2 {
-  grid-column-start: 2;
-  grid-column-end: 3;
-  grid-row-start: 6;
-  grid-row-end: 10;
+  grid-column: 2 / 3;
+  grid-row: 6 / 10;
 }
 
 .calendario-tarjeta-3 {
   background-color: rgb(227, 206, 206);
-  grid-column-start: 3;
-  grid-column-end: 4;
-  grid-row-start: 3;
-  grid-row-end: 5;
+  grid-column: 3 / 4;
+  grid-row: 3 / 5;
 }
 
 .calendario-tarjeta-4 {
   background-color: rgb(224, 197, 183);
-  grid-column-start: 3;
-  grid-column-end: 4;
-  grid-row-start: 5;
-  grid-row-end: 8;
+  grid-column: 3 / 4;
+  grid-row: 5 / 8;
 }
 
 .calendario-tarjeta-5 {
   background-color: rgb(224, 197, 183);
-  grid-column-start: 4;
-  grid-column-end: 5;
-  grid-row-start: 7;
-  grid-row-end: 10;
+  grid-column: 4 / 5;
+  grid-row: 7 / 10;
+}
+
+/* --- FILAS DE FONDO Y BORDES --- */
+
+.calendario-fila {
+  grid-column: 1 / 5;
+  border-bottom: 1px solid #e0e0e0;
+  z-index: 1;
+  pointer-events: none;
 }
 
 .calendario-linea-gris {
-  background-color: lightgray;
-  /* position: absolute; */
+  background-color: #f0f0f0;
 }
 
 .linea-1 {
-  grid-column-start: 1;
-  grid-column-end: 5;
-  grid-row-start: 4;
-  grid-row-end: 6;
+  grid-row: 4 / 6;
 }
 
 .linea-2 {
-  grid-column-start: 1;
-  grid-column-end: 5;
-  grid-row-start: 8;
-  grid-row-end: 10;
-  grid-auto-flow: dense;
+  grid-row: 8 / 10;
+}
+
+.calendario-linea-gris-ultima {
+  border-radius: 0 0 1rem 1rem;
 }
 
 section {
@@ -632,7 +637,7 @@ footer {
   } */
 
   * {
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .contenido {
@@ -666,9 +671,20 @@ footer {
   }
 
   .contenido-footer {
+    width: 100%;
     flex-direction: column;
-    align-items: center;
+    align-items: start;
     justify-content: center;
+    gap: 28px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  .footer-about {
+    width: unset;
+    span {
+      font-size: 2rem;
+    }
   }
 
   .sedes {
@@ -684,11 +700,16 @@ footer {
     width: 100%;
   }
 
-
   .hero-content {
     h1 {
-      font-size: 40px;
-      line-height: 40px;
+      margin-top: 8rem;
+      font-family: "Inter";
+      font-weight: 600;
+      font-size: 3rem;
+      line-height: 3rem;
+    }
+    p {
+      max-width: unset;
     }
   }
 
@@ -701,5 +722,51 @@ footer {
 
   .seccion-donde {
     margin-top: 5rem;
+  }
+
+  .seccion-programacion-entradas {
+    order: -1;
+  }
+
+  .hero-top {
+    span {
+      display: none;
+    }
+  }
+
+  .peliculas {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    height: unset;
+  }
+
+  .pelicula {
+    grid-column-start: unset;
+    grid-column-end: unset;
+    grid-row-start: unset;
+    grid-row-end: unset;
+    min-height: 180px;
+  }
+
+  .pelicula-1 {
+    grid-row: span 2;
+    grid-column: span 2;
+  }
+
+  .pelicula-2 {
+    grid-row: span 2;
+  }
+
+  .pelicula-5 {
+    grid-row: span 2;
+  }
+
+  .pelicula-6 {
+    grid-row: span 2;
+  }
+
+  .circulo-mediano {
+    height: 4rem;
+    width: 4rem;
   }
 }

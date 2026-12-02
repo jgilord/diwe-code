@@ -93,18 +93,30 @@
         <div class="seccion-programacion-calendario">
           <span class="span-subtitulo">VIERNES 14 DE NOVIEMBRE</span>
           <h3>PROGRAMACIÓN POR SALAS</h3>
-
           <div class="calendario">
-            <span class="calendario-titulo-linea"></span>
-            <span class="calendario-titulo calendario-titulo-primero">SALA MAYOR</span>
-            <span class="calendario-titulo">SALA LUMIÈRE</span>
-            <span class="calendario-titulo">SALA VARDA</span>
+            <!-- Fondos de cada fila (de la 1 a la 9) -->
+            <div class="calendario-fila" style="grid-row: 1;"></div>
+            <div class="calendario-fila" style="grid-row: 2;"></div>
+            <div class="calendario-fila" style="grid-row: 3;"></div>
+            <div class="calendario-fila calendario-linea-gris" style="grid-row: 4;"></div>
+            <div class="calendario-fila calendario-linea-gris" style="grid-row: 5;"></div>
+            <div class="calendario-fila" style="grid-row: 6;"></div>
+            <div class="calendario-fila" style="grid-row: 7;"></div>
+            <div class="calendario-fila calendario-linea-gris" style="grid-row: 8;"></div>
+            <div class="calendario-fila calendario-linea-gris calendario-linea-gris-ultima" style="grid-row: 9;"></div>
 
+            <!-- Títulos de las salas -->
+            <span class="calendario-titulo calendario-titulo-1">SALA MAYOR</span>
+            <span class="calendario-titulo calendario-titulo-2">SALA LUMIÈRE</span>
+            <span class="calendario-titulo calendario-titulo-3">SALA VARDA</span>
+
+            <!-- Horas -->
             <span class="calendario-hora calendario-hora-16">16:00</span>
             <span class="calendario-hora calendario-hora-17">17:00</span>
             <span class="calendario-hora calendario-hora-18">18:00</span>
             <span class="calendario-hora calendario-hora-19">19:00</span>
 
+            <!-- Tarjetas de películas -->
             <div class="calendario-tarjeta calendario-tarjeta-1">
               <h6>La costa sin faro</h6>
               <p>16:00 · 90min</p>
@@ -130,6 +142,7 @@
               <p>16:00 · 90min</p>
             </div>
           </div>
+
         </div>
         <div class="seccion-programacion-entradas">
           <p>TAQUILLA</p>
@@ -192,7 +205,7 @@
             <div class="circulo circulo-pequenio"></div>
             <!-- Los span son las lineas -->
             <span></span>
-            <h4>LOS AÑOS DE SAL</h4>
+            <h4>HILOS</h4>
             <p>Irene Coll · 2026</p>
 
           </div>
@@ -265,11 +278,11 @@
         <p>Festival ficticio creado para el examen de CSS Grid del módulo de Diseño de monofaces Web.</p>
       </div>
       <div class="footer-info">
-        <span>TAQUILLA</span>
+        <span class="mono">TAQUILLA</span>
         <p>Teatro Principal, de 11:00 a 21:00</p>
       </div>
       <div class="footer-info">
-        <span>CONTACTO</span>
+        <span class="mono">CONTACTO</span>
         <p><a href="mailto:info@fotograma.example">info@fotograma.example</a></p>
       </div>
     </div>
