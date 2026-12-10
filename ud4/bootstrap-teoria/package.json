@@ -1,0 +1,23 @@
+{
+  "name": "bootstrap-teoria",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "sass": "^1.109.0",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "@floating-ui/dom": "^1.8.0",
+    "bootstrap": "^6.0.0-alpha.2",
+    "vanilla-calendar-pro": "^3.4.2"
+  }
+}
