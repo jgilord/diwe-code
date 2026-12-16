@@ -29,26 +29,40 @@
         <div class="container">
           <div class="row">
             <div class="col">
-              <img src="images/logo.svg" alt="" class="my-5" style="max-height: 32px;">
-            </div>
-            <div class="col d-flex justify-content-end align-items-center gap-6">
-              <div class="nav-overflow" data-bs-toggle="nav-overflow">
-                <ul class="nav nav-underline justify-content-end">
-                  <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="#">Home</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link" href="#">Details</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link" href="#">Services</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link" href="#">Projects</a>
-                  </li>
-                </ul>
-              </div>
-              <button type="button" class="btn-outline theme-danger rounded-pill d-none lg:d-block">Contant Us</button>
+              <!-- Este navbar lo he copiado de los componentes de bootstap y va muy bien -->
+              <nav class="navbar lg:navbar-expand bg-1 fg-2 w-100" style="background-color: transparent;">
+                <div class="container-fluid">
+                  <img src="images/logo.svg" alt="" class="my-5" style="max-height: 32px;">
+                  <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                  </button>
+                  <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+                    <div class="drawer-header">
+                      <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                    </div>
+                    <div class="drawer-body">
+                      <ul class="navbar-nav lg:ms-auto">
+                        <li class="nav-item">
+                          <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link" href="#">Details</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link" href="#">Services</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link" href="#">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                          <button type="button" class="btn-outline theme-danger rounded-pill">Contact Us</button>
+                        </li>
+                      </ul>
+                    </div>
+                  </dialog>
+                </div>
+              </nav>
             </div>
           </div>
         </div>
@@ -61,7 +75,7 @@
         <img src="images/decoration-star.svg" alt="" class="position-absolute" style="height: 370px; top: calc(50% - 185px); left: -170px; z-index: -1;">
         <img src="images/decoration-star.svg" alt="" class="position-absolute" style="height: 370px; top: calc(50% - 185px); right: -170px; z-index: -1;">
         <div class="container">
-          <div class="row gap-7">
+          <div class="row gap-7 justify-content-center">
             <div class="col-12 lg:col d-flex flex-column justify-content-center gap-4">
               <h2 class="text-4xl fw-bold color-blue-900 text-center lg:text-start">The <span style="color: var(--bs-blue-700);">Perfect</span> Office Space</h2>
               <p class="fs-lg text-center lg:text-start">
@@ -69,11 +83,11 @@
                 functional environments. Let us bring your vision to lite.
               </p>
               <div class="d-flex justify-content-center gap-5 lg:justify-content-start">
-                <button type="button" class="btn-solid theme-primary rounded-pill border-0 btn-lg" style="background-color: var(--bs-blue-700);">More Details</button>
-                <button type="button" class="btn-outline theme-danger rounded-pill btn-lg">Contant Us</button>
+                <button type="button" class="btn-solid theme-primary rounded-pill border-0 py-5 px-7 lg:py-2 lg:px-4" style="background-color: var(--bs-blue-700);">More Details</button>
+                <button type="button" class="btn-outline theme-danger rounded-pill btn-lg py-5 px-7 lg:py-2 lg:px-4">Contant Us</button>
               </div>
             </div>
-            <div class="col-12 lg:col d-flex">
+            <div class="col-12 md:col-8 lg:col d-flex">
               <img src="images/header.png" alt="" class="w-100">
             </div>
           </div>
@@ -85,19 +99,19 @@
       <div class="col">
         <div class="container">
           <div class="row">
-            <div class="col-6 lg:col d-flex flex-column justify-content-end align-items-center">
+            <div class="col-6 md:col d-flex flex-column justify-content-end align-items-center">
               <h3 class="text-6xl fw-bold color-blue-900">328</h3>
               <p class="fw-normal" style="color: var(--bs-gray-800);">Happy Customers</p>
             </div>
-            <div class="col-6 lg:col d-flex flex-column justify-content-end align-items-center">
+            <div class="col-6 md:col d-flex flex-column justify-content-end align-items-center">
               <h3 class="text-6xl fw-bold color-blue-900">285</h3>
               <p class="fw-normal" style="color: var(--bs-gray-800);">Issues Solved</p>
             </div>
-            <div class="col-6 lg:col d-flex flex-column justify-content-end align-items-center">
+            <div class="col-6 md:col d-flex flex-column justify-content-end align-items-center">
               <h3 class="text-6xl fw-bold color-blue-900">159</h3>
               <p class="fw-normal" style="color: var(--bs-gray-800);">Good Reviews</p>
             </div>
-            <div class="col-6 lg:col d-flex flex-column justify-content-end align-items-center">
+            <div class="col-6 md:col d-flex flex-column justify-content-end align-items-center">
               <h3 class="text-6xl fw-bold color-blue-900">128</h3>
               <p class="fw-normal" style="color: var(--bs-gray-800);">Case Studies</p>
             </div>
@@ -128,17 +142,17 @@
         <img src="images/decoration-star.svg" alt="" class="position-absolute" style="height: 370px; top: calc(50% - 185px); left: -170px; z-index: -1;">
         <div class="container">
           <div class="row">
-            <div class="col d-flex justify-content-center">
-              <!-- <img src="images/details-1.png" alt=""> -->
+            <div class="col-12 lg:col d-flex justify-content-center">
+              <img src="images/details-1.png" alt="">
             </div>
-            <div class="col d-flex flex-column gap-6 justify-content-center">
+            <div class="col-12 lg:col mt-6 d-flex flex-column gap-6 justify-content-center">
               <div class="row">
                 <div class="col">
                   <h2 class="fw-bold color-blue-900">Creating <span style="color: var(--bs-blue-700);">Unique</span> Office Spaces</h2>
                 </div>
               </div>
               <div class="row ps-4">
-                <div class="col-1">
+                <div class="col-2 md:col-1">
                   <svg xmlns="http://www.w3.org/2000/svg" width="100%" fill="var(--bs-blue-700)" class="bi bi-check-lg" viewBox="0 0 16 16">
                     <path d="M12.736 3.97a.733.733 0 0 1 1.047 0c.286.289.29.756.01 1.05L7.88 12.01a.733.733 0 0 1-1.065.02L3.217 8.384a.757.757 0 0 1 0-1.06.733.733 0 0 1 1.047 0l3.052 3.093 5.4-6.425z"/>
                   </svg>
@@ -149,7 +163,7 @@
                 </div>
               </div>
               <div class="row ps-4">
-                <div class="col-1">
+                <div class="col-2 md:col-1">
                   <svg xmlns="http://www.w3.org/2000/svg" width="100%" fill="var(--bs-blue-700)" class="bi bi-check-lg" viewBox="0 0 16 16">
                     <path d="M12.736 3.97a.733.733 0 0 1 1.047 0c.286.289.29.756.01 1.05L7.88 12.01a.733.733 0 0 1-1.065.02L3.217 8.384a.757.757 0 0 1 0-1.06.733.733 0 0 1 1.047 0l3.052 3.093 5.4-6.425z"/>
                   </svg>
@@ -160,7 +174,7 @@
                 </div>
               </div>
               <div class="row ps-4">
-                <div class="col-1">
+                <div class="col-2 md:col-1">
                   <svg xmlns="http://www.w3.org/2000/svg" width="100%" fill="var(--bs-blue-700)" class="bi bi-check-lg" viewBox="0 0 16 16">
                     <path d="M12.736 3.97a.733.733 0 0 1 1.047 0c.286.289.29.756.01 1.05L7.88 12.01a.733.733 0 0 1-1.065.02L3.217 8.384a.757.757 0 0 1 0-1.06.733.733 0 0 1 1.047 0l3.052 3.093 5.4-6.425z"/>
                   </svg>
@@ -171,7 +185,7 @@
                 </div>
               </div>
               <div class="row ps-4">
-                <div class="col-1">
+                <div class="col-2 md:col-1">
                   <svg xmlns="http://www.w3.org/2000/svg" width="100%" fill="var(--bs-blue-700)" class="bi bi-check-lg" viewBox="0 0 16 16">
                     <path d="M12.736 3.97a.733.733 0 0 1 1.047 0c.286.289.29.756.01 1.05L7.88 12.01a.733.733 0 0 1-1.065.02L3.217 8.384a.757.757 0 0 1 0-1.06.733.733 0 0 1 1.047 0l3.052 3.093 5.4-6.425z"/>
                   </svg>
@@ -182,7 +196,7 @@
               </div>
               <div class="row">
                 <div class="col">
-                  <button type="button" class="btn-solid theme-primary rounded-pill border-0" style="background-color: var(--bs-blue-700);">Get Started</button>
+                  <button type="button" class="btn-solid theme-primary rounded-pill border-0 py-5 px-7 lg:py-2 lg:px-4" style="background-color: var(--bs-blue-700);">Get Started</button>
                 </div>
               </div>
 
@@ -196,9 +210,9 @@
       <div class="col my-8">
         <div class="container">
           <div class="row justify-content-center">
-            <div class="col-5">
-              <h2 class="fw-bold color-blue-900"><span style="color: var(--bs-pink-500);">Services</span> that we offer</h2>
-              <p class="" style="color: var(--bs-gray-800);">
+            <div class="col-12 lg:col-5">
+              <h2 class="text-center lg:text-start fw-bold color-blue-900"><span style="color: var(--bs-pink-500);">Services</span> that we offer</h2>
+              <p class="text-center lg:text-start" style="color: var(--bs-gray-800);">
                 At our company, we provide a Wide range of services to meet all your
                 office design needs. With our expertise and attention to detail, we
                 ensure that every aspect of your office space is carefully considered
@@ -207,46 +221,48 @@
             </div>
             <div class="col">
               <div class="row">
-                <div class="col sm:col-4 d-flex flex-column align-items-center">
+                <div class="col-12 mb-6 lg:mb-0 md:col-4 d-flex flex-column align-items-center">
                   <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" fill="var(--bs-pink-500)" class="bi bi-rocket-takeoff-fill" viewBox="0 0 16 16">
                     <path d="M12.17 9.53c2.307-2.592 3.278-4.684 3.641-6.218.21-.887.214-1.58.16-2.065a3.6 3.6 0 0 0-.108-.563 2 2 0 0 0-.078-.23V.453c-.073-.164-.168-.234-.352-.295a2 2 0 0 0-.16-.045 4 4 0 0 0-.57-.093c-.49-.044-1.19-.03-2.08.188-1.536.374-3.618 1.343-6.161 3.604l-2.4.238h-.006a2.55 2.55 0 0 0-1.524.734L.15 7.17a.512.512 0 0 0 .433.868l1.896-.271c.28-.04.592.013.955.132.232.076.437.16.655.248l.203.083c.196.816.66 1.58 1.275 2.195.613.614 1.376 1.08 2.191 1.277l.082.202c.089.218.173.424.249.657.118.363.172.676.132.956l-.271 1.9a.512.512 0 0 0 .867.433l2.382-2.386c.41-.41.668-.949.732-1.526zm.11-3.699c-.797.8-1.93.961-2.528.362-.598-.6-.436-1.733.361-2.532.798-.799 1.93-.96 2.528-.361s.437 1.732-.36 2.531Z"/>
                     <path d="M5.205 10.787a7.6 7.6 0 0 0 1.804 1.352c-1.118 1.007-4.929 2.028-5.054 1.903-.126-.127.737-4.189 1.839-5.18.346.69.837 1.35 1.411 1.925"/>
                   </svg>
-                  <p class="fs-md fw-bold" style="color: var(--bs-gray-800);">Space Analysis & Planning</p>
+                  <p class="fs-lg lg:fs-md fw-bold text-center" style="color: var(--bs-gray-800);">Space Analysis & Planning</p>
+                  <div class="w-100 border-bottom md:d-none"></div>
                 </div>
-                <div class="col sm:col-4 d-flex flex-column align-items-center">
+                <div class="col-12 mb-6 lg:mb-0 md:col-4 d-flex flex-column align-items-center">
                   <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" fill="var(--bs-pink-500)" class="bi bi-clock-fill" viewBox="0 0 16 16">
                     <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"/>
                   </svg>
-                  <p class="fs-md fw-bold" style="color: var(--bs-gray-800);">Design & Color Choosing</p>
+                  <p class="fs-lg lg:fs-md fw-bold text-center" style="color: var(--bs-gray-800);">Design & Color Choosing</p>
+                  <div class="w-100 border-bottom md:d-none"></div>
                 </div>
-                <div class="col sm:col-4 d-flex flex-column align-items-center">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" fill="var(--bs-pink-500)" class="bi bi-rocket-takeoff-fill" viewBox="0 0 16 16">
-                    <path d="M12.17 9.53c2.307-2.592 3.278-4.684 3.641-6.218.21-.887.214-1.58.16-2.065a3.6 3.6 0 0 0-.108-.563 2 2 0 0 0-.078-.23V.453c-.073-.164-.168-.234-.352-.295a2 2 0 0 0-.16-.045 4 4 0 0 0-.57-.093c-.49-.044-1.19-.03-2.08.188-1.536.374-3.618 1.343-6.161 3.604l-2.4.238h-.006a2.55 2.55 0 0 0-1.524.734L.15 7.17a.512.512 0 0 0 .433.868l1.896-.271c.28-.04.592.013.955.132.232.076.437.16.655.248l.203.083c.196.816.66 1.58 1.275 2.195.613.614 1.376 1.08 2.191 1.277l.082.202c.089.218.173.424.249.657.118.363.172.676.132.956l-.271 1.9a.512.512 0 0 0 .867.433l2.382-2.386c.41-.41.668-.949.732-1.526zm.11-3.699c-.797.8-1.93.961-2.528.362-.598-.6-.436-1.733.361-2.532.798-.799 1.93-.96 2.528-.361s.437 1.732-.36 2.531Z"/>
-                    <path d="M5.205 10.787a7.6 7.6 0 0 0 1.804 1.352c-1.118 1.007-4.929 2.028-5.054 1.903-.126-.127.737-4.189 1.839-5.18.346.69.837 1.35 1.411 1.925"/>
+                <div class="col-12 mb-6 lg:mb-0 md:col-4 d-flex flex-column align-items-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" fill="var(--bs-pink-500)" class="bi bi-chat-fill" viewBox="0 0 16 16">
+                    <path d="M8 15c4.418 0 8-3.134 8-7s-3.582-7-8-7-8 3.134-8 7c0 1.76.743 3.37 1.97 4.6-.097 1.016-.417 2.13-.771 2.966-.079.186.074.394.273.362 2.256-.37 3.597-.938 4.18-1.234A9 9 0 0 0 8 15"/>
                   </svg>
-                  <p class="fs-md fw-bold" style="color: var(--bs-gray-800);">Materials & Delivery</p>
+                  <p class="fs-lg lg:fs-md fw-bold text-center" style="color: var(--bs-gray-800);">Materials & Delivery</p>
+                  <div class="w-100 border-bottom md:d-none"></div>
                 </div>
-                <div class="col sm:col-4 d-flex flex-column align-items-center">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" fill="var(--bs-pink-500)" class="bi bi-rocket-takeoff-fill" viewBox="0 0 16 16">
-                    <path d="M12.17 9.53c2.307-2.592 3.278-4.684 3.641-6.218.21-.887.214-1.58.16-2.065a3.6 3.6 0 0 0-.108-.563 2 2 0 0 0-.078-.23V.453c-.073-.164-.168-.234-.352-.295a2 2 0 0 0-.16-.045 4 4 0 0 0-.57-.093c-.49-.044-1.19-.03-2.08.188-1.536.374-3.618 1.343-6.161 3.604l-2.4.238h-.006a2.55 2.55 0 0 0-1.524.734L.15 7.17a.512.512 0 0 0 .433.868l1.896-.271c.28-.04.592.013.955.132.232.076.437.16.655.248l.203.083c.196.816.66 1.58 1.275 2.195.613.614 1.376 1.08 2.191 1.277l.082.202c.089.218.173.424.249.657.118.363.172.676.132.956l-.271 1.9a.512.512 0 0 0 .867.433l2.382-2.386c.41-.41.668-.949.732-1.526zm.11-3.699c-.797.8-1.93.961-2.528.362-.598-.6-.436-1.733.361-2.532.798-.799 1.93-.96 2.528-.361s.437 1.732-.36 2.531Z"/>
-                    <path d="M5.205 10.787a7.6 7.6 0 0 0 1.804 1.352c-1.118 1.007-4.929 2.028-5.054 1.903-.126-.127.737-4.189 1.839-5.18.346.69.837 1.35 1.411 1.925"/>
+                <div class="col-12 mb-6 lg:mb-0 md:col-4 d-flex flex-column align-items-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" fill="var(--bs-pink-500)" class="bi bi-tools" viewBox="0 0 16 16">
+                    <path d="M1 0 0 1l2.2 3.081a1 1 0 0 0 .815.419h.07a1 1 0 0 1 .708.293l2.675 2.675-2.617 2.654A3.003 3.003 0 0 0 0 13a3 3 0 1 0 5.878-.851l2.654-2.617.968.968-.305.914a1 1 0 0 0 .242 1.023l3.27 3.27a.997.997 0 0 0 1.414 0l1.586-1.586a.997.997 0 0 0 0-1.414l-3.27-3.27a1 1 0 0 0-1.023-.242L10.5 9.5l-.96-.96 2.68-2.643A3.005 3.005 0 0 0 16 3q0-.405-.102-.777l-2.14 2.141L12 4l-.364-1.757L13.777.102a3 3 0 0 0-3.675 3.68L7.462 6.46 4.793 3.793a1 1 0 0 1-.293-.707v-.071a1 1 0 0 0-.419-.814zm9.646 10.646a.5.5 0 0 1 .708 0l2.914 2.915a.5.5 0 0 1-.707.707l-2.915-2.914a.5.5 0 0 1 0-.708M3 11l.471.242.529.026.287.445.445.287.026.529L5 13l-.242.471-.026.529-.445.287-.287.445-.529.026L3 15l-.471-.242L2 14.732l-.287-.445L1.268 14l-.026-.529L1 13l.242-.471.026-.529.445-.287.287-.445.529-.026z"/>
                   </svg>
-                  <p class="fs-md fw-bold" style="color: var(--bs-gray-800);">Execute The Concept</p>
+                  <p class="fs-lg lg:fs-md fw-bold text-center" style="color: var(--bs-gray-800);">Execute The Concept</p>
+                  <div class="w-100 border-bottom md:d-none"></div>
                 </div>
-                <div class="col sm:col-4 d-flex flex-column align-items-center">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" fill="var(--bs-pink-500)" class="bi bi-rocket-takeoff-fill" viewBox="0 0 16 16">
-                    <path d="M12.17 9.53c2.307-2.592 3.278-4.684 3.641-6.218.21-.887.214-1.58.16-2.065a3.6 3.6 0 0 0-.108-.563 2 2 0 0 0-.078-.23V.453c-.073-.164-.168-.234-.352-.295a2 2 0 0 0-.16-.045 4 4 0 0 0-.57-.093c-.49-.044-1.19-.03-2.08.188-1.536.374-3.618 1.343-6.161 3.604l-2.4.238h-.006a2.55 2.55 0 0 0-1.524.734L.15 7.17a.512.512 0 0 0 .433.868l1.896-.271c.28-.04.592.013.955.132.232.076.437.16.655.248l.203.083c.196.816.66 1.58 1.275 2.195.613.614 1.376 1.08 2.191 1.277l.082.202c.089.218.173.424.249.657.118.363.172.676.132.956l-.271 1.9a.512.512 0 0 0 .867.433l2.382-2.386c.41-.41.668-.949.732-1.526zm.11-3.699c-.797.8-1.93.961-2.528.362-.598-.6-.436-1.733.361-2.532.798-.799 1.93-.96 2.528-.361s.437 1.732-.36 2.531Z"/>
-                    <path d="M5.205 10.787a7.6 7.6 0 0 0 1.804 1.352c-1.118 1.007-4.929 2.028-5.054 1.903-.126-.127.737-4.189 1.839-5.18.346.69.837 1.35 1.411 1.925"/>
+                <div class="col-12 mb-6 lg:mb-0 md:col-4 d-flex flex-column align-items-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" fill="var(--bs-pink-500)" class="bi bi-pie-chart-fill" viewBox="0 0 16 16">
+                    <path d="M15.985 8.5H8.207l-5.5 5.5a8 8 0 0 0 13.277-5.5zM2 13.292A8 8 0 0 1 7.5.015v7.778zM8.5.015V7.5h7.485A8 8 0 0 0 8.5.015"/>
                   </svg>
-                  <p class="fs-md fw-bold" style="color: var(--bs-gray-800);">Create A Great Atmosphere</p>
+                  <p class="fs-lg lg:fs-md fw-bold text-center" style="color: var(--bs-gray-800);">Create A Great Atmosphere</p>
+                  <div class="w-100 border-bottom md:d-none"></div>
                 </div>
-                <div class="col sm:col-4 d-flex flex-column align-items-center">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" fill="var(--bs-pink-500)" class="bi bi-rocket-takeoff-fill" viewBox="0 0 16 16">
-                    <path d="M12.17 9.53c2.307-2.592 3.278-4.684 3.641-6.218.21-.887.214-1.58.16-2.065a3.6 3.6 0 0 0-.108-.563 2 2 0 0 0-.078-.23V.453c-.073-.164-.168-.234-.352-.295a2 2 0 0 0-.16-.045 4 4 0 0 0-.57-.093c-.49-.044-1.19-.03-2.08.188-1.536.374-3.618 1.343-6.161 3.604l-2.4.238h-.006a2.55 2.55 0 0 0-1.524.734L.15 7.17a.512.512 0 0 0 .433.868l1.896-.271c.28-.04.592.013.955.132.232.076.437.16.655.248l.203.083c.196.816.66 1.58 1.275 2.195.613.614 1.376 1.08 2.191 1.277l.082.202c.089.218.173.424.249.657.118.363.172.676.132.956l-.271 1.9a.512.512 0 0 0 .867.433l2.382-2.386c.41-.41.668-.949.732-1.526zm.11-3.699c-.797.8-1.93.961-2.528.362-.598-.6-.436-1.733.361-2.532.798-.799 1.93-.96 2.528-.361s.437 1.732-.36 2.531Z"/>
-                    <path d="M5.205 10.787a7.6 7.6 0 0 0 1.804 1.352c-1.118 1.007-4.929 2.028-5.054 1.903-.126-.127.737-4.189 1.839-5.18.346.69.837 1.35 1.411 1.925"/>
+                <div class="col-12 mb-6 lg:mb-0 md:col-4 d-flex flex-column align-items-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" fill="var(--bs-pink-500)" class="bi bi-bar-chart-steps" viewBox="0 0 16 16">
+                    <path d="M.5 0a.5.5 0 0 1 .5.5v15a.5.5 0 0 1-1 0V.5A.5.5 0 0 1 .5 0M2 1.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-4a.5.5 0 0 1-.5-.5zm2 4a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-7a.5.5 0 0 1-.5-.5zm2 4a.5.5 0 0 1 .5-.5h6a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1-.5-.5zm2 4a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-7a.5.5 0 0 1-.5-.5z"/>
                   </svg>
-                  <p class="fs-md fw-bold" style="color: var(--bs-gray-800);">Evaluation & Reporting</p>
+                  <p class="fs-lg lg:fs-md fw-bold text-center" style="color: var(--bs-gray-800);">Evaluation & Reporting</p>
+                  <div class="w-100 border-bottom md:d-none"></div>
                 </div>
               </div>
             </div>
@@ -260,18 +276,18 @@
         <img src="images/decoration-star.svg" alt="" class="position-absolute" style="height: 370px; top: calc(50% - 185px); right: -170px; z-index: -1;">
         <div class="container">
           <div class="row justify-content-center">
-            <div class="col-7">
-              <h2 class="fw-bold color-blue-900">Transform Your Workspace For Enhanced <span style="color: var(--bs-blue-700);">Productivity</span></h2>
-              <p class="" style="color: var(--bs-gray-800);">
+            <div class="col-12 lg:col d-flex flex-column align-items-center lg:align-items-start">
+              <h2 class="text-center lg:text-start fw-bold color-blue-900">Transform Your Workspace For Enhanced <span style="color: var(--bs-blue-700);">Productivity</span></h2>
+              <p class="text-center lg:text-start" style="color: var(--bs-gray-800);">
                 A thoughtfully designed and well-organized office space has a profound impact on
                 productivity and employee satisfaction. It sets the stage for seamless collaboration,
                 efficient workflows, and creative inspiration. At our company, we specialize in
                 creating tailored office environments that maximize productivity and elevate the
                 overall work experience.
               </p>
-              <button type="button" class="btn-solid theme-primary rounded-pill border-0" style="background-color: var(--bs-blue-700);">Get Started</button>
+              <button type="button" class="btn-solid theme-primary rounded-pill border-0 py-5 px-7 lg:py-2 lg:px-4 w-fit" style="background-color: var(--bs-blue-700);">Get Started</button>
             </div>
-            <div class="col d-flex justify-content-center">
+            <div class="col-12 lg:col mt-6 lg:mt-0 d-flex justify-content-center">
               <img src="images/details-2.png" alt="">
             </div>
           </div>
@@ -283,12 +299,12 @@
       <div class="col my-8">
         <div class="container">
           <div class="row justify-content-center">  
-            <div class="col-8 xl:col-6 d-flex flex-column align-items-center gap-3">
+            <div class="col xl:col-6 d-flex flex-column align-items-center gap-3">
               <h3 class="text-center fw-bold color-blue-900 fs-lg lh-md">
                 Our team of highly skilled designers and interior construction workers
                 can deliver above your level of expections
               </h3>
-              <button type="button" class="btn-solid theme-primary rounded-pill border-0 w-fit" style="background-color: var(--bs-pink-500);">Get Quote</button>
+              <button type="button" class="btn-solid theme-primary rounded-pill border-0 py-5 px-7 lg:py-2 lg:px-4 w-fit" style="background-color: var(--bs-pink-500);">Get Quote</button>
             </div>
           </div>
         </div>
@@ -302,50 +318,50 @@
             <h2 class="fw-bold color-blue-900 text-center mb-9">Some of our <span style="color: var(--bs-pink-500);">Projects</span></h2>
           </div>
           <div class="row gap-7">
-            <div class="col-4 d-flex flex-column gap-3">
+            <div class="col-12 md:col-4 d-flex flex-column gap-4">
               <img src="images/project-1.jpg" alt="" class="w-100">
-              <p class="fs-md fw-bold px-4 color-blue-900 m-0">Office space for banking</p>
-              <p class="fs-sm px-4 m-0">
+              <p class="fs-lg fw-bold px-4 color-blue-900 m-0">Office space for banking</p>
+              <p class="fs-md px-4 m-0">
                 Lorem ipsum dolor sit amet consectetur,
                 adipisicing elit. Dolore, impedit. <a href="">Read More</a>
               </p>
             </div>
-            <div class="col-4 d-flex flex-column gap-3">
+            <div class="col-12 md:col-4 d-flex flex-column gap-4">
               <img src="images/project-2.jpg" alt="" class="w-100">
-              <p class="fs-md fw-bold px-4 color-blue-900 m-0">Planning and design for startup</p>
-              <p class="fs-sm px-4 m-0">
+              <p class="fs-lg fw-bold px-4 color-blue-900 m-0">Planning and design for startup</p>
+              <p class="fs-md px-4 m-0">
                 Lorem ipsum dolor sit amet consectetur,
                 adipisicing elit. Dolore, impedit. <a href="">Read More</a>
               </p>
             </div>
-            <div class="col-4 d-flex flex-column gap-3">
+            <div class="col-12 md:col-4 d-flex flex-column gap-4">
               <img src="images/project-3.jpg" alt="" class="w-100">
-              <p class="fs-md fw-bold px-4 color-blue-900 m-0">Colors & materials update</p>
-              <p class="fs-sm px-4 m-0">
+              <p class="fs-lg fw-bold px-4 color-blue-900 m-0">Colors & materials update</p>
+              <p class="fs-md px-4 m-0">
                 Lorem ipsum dolor sit amet consectetur,
                 adipisicing elit. Dolore, impedit. <a href="">Read More</a>
               </p>
             </div>
-            <div class="col-4 d-flex flex-column gap-3">
+            <div class="col-12 md:col-4 d-flex flex-column gap-4">
               <img src="images/project-4.jpg" alt="" class="w-100">
-              <p class="fs-md fw-bold px-4 color-blue-900 m-0">Analysis and floor design</p>
-              <p class="fs-sm px-4 m-0">
+              <p class="fs-lg fw-bold px-4 color-blue-900 m-0">Analysis and floor design</p>
+              <p class="fs-md px-4 m-0">
                 Lorem ipsum dolor sit amet consectetur,
                 adipisicing elit. Dolore, impedit. <a href="">Read More</a>
               </p>
             </div>
-            <div class="col-4 d-flex flex-column gap-3">
+            <div class="col-12 md:col-4 d-flex flex-column gap-4">
               <img src="images/project-5.jpg" alt="" class="w-100">
-              <p class="fs-md fw-bold px-4 color-blue-900 m-0">Office space decoration</p>
-              <p class="fs-sm px-4 m-0">
+              <p class="fs-lg fw-bold px-4 color-blue-900 m-0">Office space decoration</p>
+              <p class="fs-md px-4 m-0">
                 Lorem ipsum dolor sit amet consectetur,
                 adipisicing elit. Dolore, impedit. <a href="">Read More</a>
               </p>
             </div>
-            <div class="col-4 d-flex flex-column gap-3">
+            <div class="col-12 md:col-4 d-flex flex-column gap-4">
               <img src="images/project-6.jpg" alt="" class="w-100">
-              <p class="fs-md fw-bold px-4 color-blue-900 m-0">Playground for kindergarten</p>
-              <p class="fs-sm px-4 m-0">
+              <p class="fs-lg fw-bold px-4 color-blue-900 m-0">Playground for kindergarten</p>
+              <p class="fs-md px-4 m-0">
                 Lorem ipsum dolor sit amet consectetur,
                 adipisicing elit. Dolore, impedit. <a href="">Read More</a>
               </p>
@@ -362,7 +378,7 @@
           <!-- Este https://getbootstrap.com/docs/6.0/components/carousel/ -->
           <div id="carouselStackedBottom" class="carousel slide flex-row align-items-center">
             <div>
-              <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedBottom" data-bs-slide="prev">
+              <button class="btn-icon btn-md rounded-circle" type="button" data-bs-target="#carouselStackedBottom" data-bs-slide="prev" style="background-color: var(--bs-pink-500); color: white;">
                 <span class="carousel-icon-prev" aria-hidden="true"></span>
                 <span class="visually-hidden">Previous</span>
               </button>
@@ -403,7 +419,7 @@
               </div>
             </div>
             <div>
-              <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedBottom" data-bs-slide="next">
+              <button class="btn-icon btn-md rounded-circle" type="button" data-bs-target="#carouselStackedBottom" data-bs-slide="next" style="background-color: var(--bs-pink-500); color: white;">
                 <span class="carousel-icon-next" aria-hidden="true"></span>
                 <span class="visually-hidden">Next</span>
               </button>
@@ -418,7 +434,7 @@
         <img src="images/decoration-star.svg" alt="" class="position-absolute" style="height: 370px; top: calc(50% - 185px); left: -170px; z-index: -1;">
         <div class="container">
           <div class="row">
-            <div class="col d-flex justify-content-center">
+            <div class="col-12 lg:col d-flex justify-content-center d-none md:d-block">
               <img src="images/contact.png" alt="">
             </div>
             <div class="col d-flex flex-column gap-6 justify-content-center">
@@ -437,22 +453,22 @@
     <div class="row py-12" style="background-color: var(--bs-gray-025);">
       <div class="col my-8">
         <div class="container">
-          <div class="row justify-content-center">  
-            <div class="col">
+          <div class="row justify-content-center gap-7">  
+            <div class="col-12 md:col">
               <p class="fw-bold mb-2 color-blue-900">About Yavin</p>
-              <p>
+              <p class="mb-0">
                 Lorem ipsum dolor sit, amet consectetur adipisicing
                 elit. Molestiae, possimus! Similique asperiores aliquid
                 accusantium laudantium.
               </p>
             </div>
-            <div class="col">
+            <div class="col-12 md:col">
               <p class="fw-bold mb-2 color-blue-900">Links</p>
               <p class="m-0">Important: <a href="">Terms & Conditions</a></p>
               <p class="m-0">Useful: <a href="">Illustrations</a></p>
               <p class="m-0">Menu: <a href="">Home, Details, Services, Contact</a></p>
             </div>
-            <div class="col">
+            <div class="col-12 md:col">
               <div class="mb-5 d-flex gap-5">
                 <svg xmlns="http://www.w3.org/2000/svg" width="46" height="46" fill="var(--bs-blue-900)" class="bi bi-facebook" viewBox="0 0 16 16">
                   <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
